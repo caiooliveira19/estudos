@@ -1,0 +1,122 @@
+* {
+  font-family: Arial;
+}
+
+h1,
+nav,
+ul,
+li {
+  list-style-type: none;
+  display: inline-block;
+}
+
+nav {
+  margin-left: 50%;
+}
+
+nav li {
+  font-size: 32px;
+  margin-left: 32px;
+  padding: 8px;
+  border-radius: 8px;
+}
+
+header {
+  padding: 32px 48px;
+  color: #97adb6;
+}
+
+h1 {
+  display: inline;
+  margin-left: 80px;
+  font-weight: bold;
+  font-size: 48px;
+}
+
+main {
+  display: flex;
+  flex-direction: column;
+}
+
+.image-container {
+  margin-bottom: 20px;
+  padding: 64px 0 16px 32px;
+
+  background-image: url("./assets/banner-lua.jpg");
+  background-repeat: no-repeat;
+  background-size: cover;
+}
+
+.text-overlay {
+  position: absolute;
+  color: white;
+  top: 25%;
+  left: 50px;
+  line-height: 1.5;
+  font-weight: bold;
+  font-size: 34px;
+}
+
+.about-us img {
+  margin: auto;
+}
+
+.about-us {
+  width: 700px;
+  margin: auto;
+}
+.about-us h2 {
+  margin: 30px 0;
+  color: #245e74;
+  font-size: 36px;
+  font-weight: bold;
+}
+
+.about-us p {
+  margin-bottom: 200px;
+  text-align: justify;
+  font-size: 32px;
+  line-height: 190%;
+  color: #245e74;
+}
+
+footer {
+  padding: 40px 80px;
+  background-color: #97adb6;
+}
+
+.mission h3 {
+  color: white;
+  font-weight: bold;
+  font-size: 36px;
+}
+
+.mission p {
+  margin-top: 8px;
+  color: white;
+  font-size: 26px;
+}
+
+span {
+  display: block;
+  padding: 30px 80px;
+  background-color: #245e74;
+}
+
+span h3 {
+  color: white;
+  text-align: center;
+  margin: 30px 0;
+}
+
+span p {
+  color: white;
+  text-align: center;
+  font-size: 14px;
+}
+
+li:hover {
+  color: white;
+  background-color: #245e74;
+  transition:0.2s;
+}

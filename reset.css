@@ -1,0 +1,13 @@
+/* Exemplo de um reset mínimo */
+* {
+  box-sizing: border-box; /* Garante que padding e border sejam incluídos no tamanho do elemento */
+}
+
+* {
+  margin: 0; /* Remove margens padrão */
+}
+
+img, picture, video, canvas, svg {
+  display: block; /* Remove espaços extras e alinha elementos */
+  max-width: 100%; /* Garante que a imagem não ultrapasse o elemento pai */
+}
